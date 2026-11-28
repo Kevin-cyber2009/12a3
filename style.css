@@ -210,11 +210,11 @@ body.bright-page{--paper:#f7f7f2;--forest:#123b50;--moss:#ee8758;--pale:#dff1ef;
 .motion-ready .scroll-reveal.is-visible{opacity:1;filter:blur(0);transform:translate3d(0,0,0) scale(1)}
 @media(max-width:700px){.motion-ready .scroll-reveal{transform:translate3d(0,54px,0) scale(.96);transition-duration:.85s,.85s,.9s}}
 @media(prefers-reduced-motion:reduce){.motion-ready .scroll-reveal,.motion-ready .scroll-reveal.is-visible{opacity:1;filter:none;transform:none;transition:none;will-change:auto}}
-:root{--serif:'Noto Serif',Georgia,'Times New Roman',serif}
+:root{--serif:'Playfair Display',Georgia,'Times New Roman',serif}
 .full-site .full-hero h1 em,.full-site .full-section-head h2 em,.full-site .contact-card h2 em{font-family:var(--display);font-style:normal;font-weight:600;letter-spacing:0}
 .full-site .full-number small{letter-spacing:.1em}
-.full-site .full-hero h1,.full-site .full-section-head h2,.full-site .contact-card h2{font-family:Arial,Helvetica,sans-serif!important;letter-spacing:normal!important;word-spacing:normal!important}
-.full-site .full-hero h1 em,.full-site .full-section-head h2 em,.full-site .contact-card h2 em{font-family:Arial,Helvetica,sans-serif!important;font-style:normal!important;font-weight:600!important;letter-spacing:normal!important;word-spacing:normal!important}
+.full-site .full-hero h1,.full-site .full-section-head h2,.full-site .contact-card h2{font-family:'Playfair Display',Georgia,serif!important;letter-spacing:normal!important;word-spacing:normal!important}
+.full-site .full-hero h1 em,.full-site .full-section-head h2 em,.full-site .contact-card h2 em{font-family:'Playfair Display',Georgia,serif!important;font-style:italic!important;font-weight:500!important;letter-spacing:normal!important;word-spacing:normal!important}
 .full-site .full-number small{font-family:Arial,Helvetica,sans-serif!important;letter-spacing:normal!important;word-spacing:normal!important}
 .full-footer .footer-credit{border:1px solid #dce8dd;border-top:3px solid #e7b36d;border-radius:14px;background:#f5f7f1;padding:18px 20px;align-self:start}
 .credit-heading{margin-bottom:8px;color:#b57959;font-size:9px;font-weight:800;letter-spacing:.14em}
