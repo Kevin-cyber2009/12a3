@@ -109,7 +109,7 @@ body.bright-page{--paper:#f7f7f2;--forest:#123b50;--moss:#ee8758;--pale:#dff1ef;
   .full-hero-copy{width:100%;text-align:center;padding:0;z-index:3}
   .full-hero .bright-label{display:inline-block;margin-bottom:22px;padding:10px 15px;border:1px solid rgba(233,196,124,.65);border-radius:30px;color:#efd18d;background:rgba(20,49,50,.18);font-size:8px;letter-spacing:.15em}
   .full-hero .bright-label>span{color:#efd18d}
-  .full-hero h1{margin:0 auto;font:700 clamp(68px,18vw,98px)/.88 var(--serif);letter-spacing:.075em;text-shadow:0 5px 22px rgba(0,0,0,.12)}
+  .full-hero h1{margin:0 auto;font:700 clamp(68px,18vw,98px)/1.04 var(--serif);letter-spacing:.075em;text-shadow:0 5px 22px rgba(0,0,0,.12)}
   .full-hero h1 span:first-child,.full-hero h1 span:last-child{color:#fff}
   .full-hero .hero-subtitle{font:italic 24px/1.2 var(--serif);letter-spacing:.015em;color:#eac777;margin:19px 0 10px}
   .full-hero .hero-slogan{font:10px/1.7 var(--sans);color:#f8f5e9;margin:0 auto;max-width:330px}
