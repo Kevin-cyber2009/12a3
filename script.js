@@ -34,7 +34,7 @@ if(contribution){
 
 // Reveal chapter content as it enters and leaves the viewport while scrolling.
 const revealTargets=document.querySelectorAll(
-  '.full-section-head, .overview-layout, .topic-ribbon, .history-timeline article, .history-image, .history-callout, .destination-card, .eco-note, .culture-intro, .culture-tile, .culture-wide-image, .culture-outro, .food-feature, .food-menu-grid article, .food-note, .today-grid article, .today-wide-image, .future-box, .past-present, .story-cards a, .quiz-panel, .memory-strip figure, .contact-card, .dq-video-frame, .video-intro'
+  '.full-section-head, .overview-layout, .topic-ribbon, .history-timeline article, .history-image, .history-callout, .destination-card, .eco-note, .culture-intro, .culture-tile, .culture-wide-image, .culture-outro, .food-feature, .food-menu-grid article, .food-note, .today-grid article, .today-wide-image, .future-box, .past-present, .story-cards a, .quiz-panel, .memory-strip figure, .contact-card, .dq-video-frame, .video-intro, .dq-gallery figure'
 );
 if(revealTargets.length && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
   document.body.classList.add('motion-ready');
