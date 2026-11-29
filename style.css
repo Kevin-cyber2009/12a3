@@ -261,5 +261,11 @@ body.bright-page{--paper:#f7f7f2;--forest:#123b50;--moss:#ee8758;--pale:#dff1ef;
   .full-site .culture-tile p,.full-site .food-menu-grid p{font-size:13px;line-height:1.7}
   .full-site .destination-text p{font-size:14px}
 }
+.full-section-head .full-number{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:5px;min-width:64px;padding-top:3px;font-size:38px;line-height:1}
+.full-section-head .full-number small{display:block;margin:0;font-size:10px;line-height:1.2;letter-spacing:.14em}
+@media(max-width:700px){
+  .full-section-head .full-number{display:flex;flex-direction:row;align-items:baseline;justify-content:center;gap:9px;min-width:0;margin:0 0 14px;padding:0;font-size:32px;line-height:1}
+  .full-section-head .full-number small{font-size:10px;line-height:1;letter-spacing:.14em}
+}
 .source-note a{color:#246f7c;font-weight:700;text-underline-offset:2px}
 @media(max-width:700px){.video-intro{font-size:13px;text-align:left}.dq-video-frame{border-radius:13px}.dq-video-frame figcaption{font-size:9px;padding:30px 11px 8px}}
