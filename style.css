@@ -254,5 +254,12 @@ body.bright-page{--paper:#f7f7f2;--forest:#123b50;--moss:#ee8758;--pale:#dff1ef;
 .photo-source a{color:#246f7c}
 .dq-video-section .full-section-head h2{max-width:760px}
 @media(max-width:700px){.youth-photo-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}.youth-photo-gallery figure:first-child{grid-column:1/-1;aspect-ratio:16/9}.youth-photo-gallery figure{aspect-ratio:4/3;border-radius:12px}.youth-photo-gallery figcaption{font-size:9px;padding:30px 9px 8px}.photo-source{text-align:left}.dq-video-section{scroll-margin-top:70px}}
+@media(min-width:701px){
+  .full-site .full-section p:not(.full-eyebrow):not(.source-note):not(.video-note):not(.photo-source):not(.standfirst){font-size:14px;line-height:1.8}
+  .full-site .full-section .standfirst{font-size:20px;line-height:1.6}
+  .full-site .full-section li{font-size:13px;line-height:1.7}
+  .full-site .culture-tile p,.full-site .food-menu-grid p{font-size:13px;line-height:1.7}
+  .full-site .destination-text p{font-size:14px}
+}
 .source-note a{color:#246f7c;font-weight:700;text-underline-offset:2px}
 @media(max-width:700px){.video-intro{font-size:13px;text-align:left}.dq-video-frame{border-radius:13px}.dq-video-frame figcaption{font-size:9px;padding:30px 11px 8px}}
